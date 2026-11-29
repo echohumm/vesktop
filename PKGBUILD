@@ -9,8 +9,8 @@
 # Bump pkgver (Vesktop tag) and _vencordver (Vencord tag) with repoupd.
 pkgname=vesktop
 _pkgname=Vesktop
-pkgver=1.7.0
-_vencordver=1.15.18
+pkgver=1.7.2
+_vencordver=1.15.19
 pkgrel=1
 pkgdesc="Standalone Electron-based Discord app with a customized Vencord built in"
 arch=('x86_64' 'aarch64')
@@ -28,8 +28,8 @@ source=("$_pkgname-$pkgver.tar.gz::https://github.com/Vencord/Vesktop/archive/v$
         "TimestampSeconds.ts"
         "vesktop.desktop"
         "vesktop.sh")
-sha256sums=('f3feadb58133a6e4555eee878f7e1ce3128abc93ba5203ace18ceafd1856e4a4'
-            '827bde3418ebe0f6c2569bc0895782bfd3bd5222186909397ead78e932bb315d'
+sha256sums=('48f38100d7135626d880be366c126f26f9cfa81d3c266209c87d7f4de791ba66'
+            '5d48269ab34b9cf54967f81eeba6dfb0a6503c7766c822e443cef76055b67790'
             '982874af665dffbc33239ba8216d4db451808020dcb46c1f7255ede09061df10'
             '0f410fa1218836fbcd5c9165363a8bfe67fad21c78d000122ba41ce47f2a3f13'
             '98fa8f661b065c2d825e24f0055a40ae01d58d23628ad7ebf6914296209dd43c'
