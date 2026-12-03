@@ -10,8 +10,8 @@
 pkgname=vesktop
 _pkgname=Vesktop
 pkgver=1.7.2
-_vencordver=1.15.19
-pkgrel=1
+_vencordver=1.15.20
+pkgrel=2
 pkgdesc="Standalone Electron-based Discord app with a customized Vencord built in"
 arch=('x86_64' 'aarch64')
 url="https://github.com/Vencord/Vesktop"
@@ -29,7 +29,7 @@ source=("$_pkgname-$pkgver.tar.gz::https://github.com/Vencord/Vesktop/archive/v$
         "vesktop.desktop"
         "vesktop.sh")
 sha256sums=('48f38100d7135626d880be366c126f26f9cfa81d3c266209c87d7f4de791ba66'
-            '5d48269ab34b9cf54967f81eeba6dfb0a6503c7766c822e443cef76055b67790'
+            '0f2d97c584768e9ecda7aa7dac9918654ad64eb08c90294529be6b2fd6c0a4f6'
             '982874af665dffbc33239ba8216d4db451808020dcb46c1f7255ede09061df10'
             '0f410fa1218836fbcd5c9165363a8bfe67fad21c78d000122ba41ce47f2a3f13'
             '98fa8f661b065c2d825e24f0055a40ae01d58d23628ad7ebf6914296209dd43c'
